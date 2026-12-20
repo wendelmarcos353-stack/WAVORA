@@ -3,7 +3,9 @@ WAVORA é uma plataforma de streaming musical moderna, criada para conectar pess
 
 MUSIC-PLATFORM/
 │
-├── FRONTEND/
+
+├── 
+FRONTEND/
 │   ├── index.html
 │   ├── login.html
 │   ├── cadastro.html
