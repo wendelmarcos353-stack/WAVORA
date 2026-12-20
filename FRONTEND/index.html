@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra, ouça e compartilhe músicas.">
+    <title>Music Platform | Sua música, seu espaço</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">♫</span>
+            <span>Music<span class="logo-light">Platform</span></span>
+        </div>
+
+        <nav>
+            <p class="nav-title">MENU</p>
+            <a href="#" class="nav-link active">⌂ <span>Início</span></a>
+            <a href="#catalogo" class="nav-link">♫ <span>Explorar</span></a>
+            <a href="#destaques" class="nav-link">✦ <span>Destaques</span></a>
+
+            <p class="nav-title library-title">SUA BIBLIOTECA</p>
+            <a href="#" class="nav-link">♡ <span>Favoritas</span></a>
+            <a href="#" class="nav-link">▤ <span>Playlists</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-message">
+                <span>🎧</span>
+                <p>Sua música.<br>Seu espaço.</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="search" id="searchInput"
+                    placeholder="Pesquisar músicas ou artistas...">
+            </div>
+
+            <div class="user-actions">
+                <a href="login.html" class="login-btn">Entrar</a>
+                <a href="cadastro.html" class="register-btn">Criar conta</a>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div class="welcome-text">
+                <span class="tag">SUA EXPERIÊNCIA MUSICAL</span>
+                <h1>A música que combina<br>com <span>você.</span></h1>
+                <p>Descubra novos sons, conheça artistas e compartilhe sua paixão pela música.</p>
+                <a href="#catalogo" class="explore-btn">Explorar músicas →</a>
+            </div>
+
+            <div class="welcome-art">
+                <div class="music-circle">♫</div>
+                <div class="music-decoration">♪</div>
+            </div>
+        </section>
+
+        <section class="music-section" id="destaques">
+            <div class="section-heading">
+                <div>
+                    <span class="section-subtitle">ESCOLHIDAS PARA VOCÊ</span>
+                    <h2>Em destaque</h2>
+                </div>
+                <a href="#catalogo">Ver catálogo →</a>
+            </div>
+
+            <div class="featured-card">
+                <div class="featured-cover">♫</div>
+                <div class="featured-info">
+                    <span class="featured-label">DESTAQUE</span>
+                    <h3>Seu próximo som favorito</h3>
+                    <p>Descubra músicas incríveis no nosso catálogo.</p>
+                    <a href="#catalogo" class="featured-btn">Explorar agora</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="music-section" id="catalogo">
+            <div class="section-heading">
+                <div>
+                    <span class="section-subtitle">DESCUBRA NOVOS SONS</span>
+                    <h2>Catálogo musical</h2>
+                </div>
+                <span class="catalog-count" id="catalogCount">0 músicas</span>
+            </div>
+
+            <div class="music-grid" id="musicGrid">
+                <!-- As músicas serão adicionadas pelo JavaScript -->
+            </div>
+
+            <p class="empty-message" id="emptyMessage">
+                Nenhuma música encontrada.
+            </p>
+        </section>
+
+        <footer>
+            <p>© 2026 Music Platform. Sua música, seu espaço. ♫</p>
+        </footer>
+
+    </main>
+
+    <section class="player">
+        <div class="current-song">
+            <div class="player-cover" id="playerCover">♫</div>
+            <div class="current-info">
+                <strong id="playerTitle">Nenhuma música</strong>
+                <span id="playerArtist">Escolha uma música</span>
+            </div>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button id="previousBtn" aria-label="Anterior">|◀</button>
+                <button id="playBtn" class="play-button" aria-label="Reproduzir">▶</button>
+                <button id="nextBtn" aria-label="Próxima">▶|</button>
+            </div>
+
+            <div class="progress-area">
+                <span id="currentTime">0:00</span>
+                <input type="range" id="progressBar"
+                    min="0" max="100" value="0">
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="volume-area">
+            <span>🔊</span>
+            <input type="range" id="volumeBar"
+                min="0" max="1" step="0.01" value="0.7">
+        </div>
+
+        <input type="file" id="localAudio"
+            accept="audio/*" hidden>
+
+        <audio id="audioPlayer"></audio>
+    </section>
+
+    <script src="js/app.js"></script>
+    <script src="js/player.js"></script>
+</body>
+</html>
